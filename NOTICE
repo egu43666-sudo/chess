@@ -1,0 +1,11 @@
+The MIT License in the LICENSE file covers this project except for the
+third-party files below, which are not covered by it.
+
+src/main/java/com/evan/chess/Pict.java
+    Written by Joe Politz and Claude Code for the CSE 11 book's picture
+    library. See the header of that file for full credits. The file states
+    no license of its own.
+
+mvnw, mvnw.cmd
+    Apache Maven Wrapper scripts, under the Apache License 2.0. See the
+    headers of those files.
